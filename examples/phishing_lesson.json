@@ -1,0 +1,18 @@
+{
+  "title": "Phishing Signals",
+  "objective": "Identify risky message signals without shaming the recipient.",
+  "questions": [
+    {
+      "prompt": "Which signal most strongly suggests a message should be verified out-of-band?",
+      "choices": {"A": "It is short", "B": "It asks for urgent gift card purchase", "C": "It includes a greeting"},
+      "answer": "B",
+      "explanation": "Urgency plus unusual payment requests are common social-engineering pressure signals."
+    },
+    {
+      "prompt": "What should a learner do after reporting a suspected phishing email?",
+      "choices": {"A": "Wait for guidance and avoid clicking links", "B": "Forward it to coworkers", "C": "Reply asking who sent it"},
+      "answer": "A",
+      "explanation": "Containment and clear reporting are safer than spreading the message."
+    }
+  ]
+}
