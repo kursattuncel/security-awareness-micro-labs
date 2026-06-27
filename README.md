@@ -19,6 +19,7 @@ Teaching roles need proof that a candidate can explain security concepts simply 
 ## Quickstart
 
 ```bash
+python -m pip install -e .
 python -m unittest discover -s tests
 python -m security_awareness_labs examples/phishing_lesson.json --answers B A
 ```
